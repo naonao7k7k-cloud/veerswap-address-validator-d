@@ -1,0 +1,16 @@
+{
+  "name": "veerswap-address-validator",
+  "description": "Zero-dependency D library for multi-chain cryptocurrency address format validation and Memo/Destination Tag checks.",
+  "homepage": "https://veerswap.com/",
+  "authors": [
+    "VeerSwap"
+  ],
+  "license": "MIT",
+  "targetType": "library",
+  "sourcePaths": [
+    "source"
+  ],
+  "importPaths": [
+    "source"
+  ]
+}
